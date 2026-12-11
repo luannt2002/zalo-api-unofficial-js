@@ -86,6 +86,7 @@ import { getMultiUsersByPhonesFactory } from "./apis/getMultiUsersByPhones.js";
 import { getMuteFactory } from "./apis/getMute.js";
 import { getOwnIdFactory } from "./apis/getOwnId.js";
 import { getPendingGroupMembersFactory } from "./apis/getPendingGroupMembers.js";
+import { getPhonebookV2Factory } from "./apis/getPhonebookV2.js";
 import { getPinConversationsFactory } from "./apis/getPinConversations.js";
 import { getPollDetailFactory } from "./apis/getPollDetail.js";
 import { getProductCatalogListFactory } from "./apis/getProductCatalogList.js";
@@ -263,6 +264,7 @@ export class API {
     public getMute: ReturnType<typeof getMuteFactory>;
     public getOwnId: ReturnType<typeof getOwnIdFactory>;
     public getPendingGroupMembers: ReturnType<typeof getPendingGroupMembersFactory>;
+    public getPhonebookV2: ReturnType<typeof getPhonebookV2Factory>;
     public getPinConversations: ReturnType<typeof getPinConversationsFactory>;
     public getPollDetail: ReturnType<typeof getPollDetailFactory>;
     public getProductCatalogList: ReturnType<typeof getProductCatalogListFactory>;
@@ -440,6 +442,7 @@ export class API {
         this.getMute = getMuteFactory(ctx, this);
         this.getOwnId = getOwnIdFactory(ctx, this);
         this.getPendingGroupMembers = getPendingGroupMembersFactory(ctx, this);
+        this.getPhonebookV2 = getPhonebookV2Factory(ctx, this);
         this.getPinConversations = getPinConversationsFactory(ctx, this);
         this.getPollDetail = getPollDetailFactory(ctx, this);
         this.getProductCatalogList = getProductCatalogListFactory(ctx, this);
